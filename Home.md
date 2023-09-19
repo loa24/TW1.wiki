@@ -2,7 +2,7 @@
 
 Task oriented 
 
-https://github.com/loa24/Tw2.git
+https://github.com/loa24/Tw2.wiki.git
 
 Function 
 
